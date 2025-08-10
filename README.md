@@ -14,6 +14,7 @@ The **Pomodoro Method** was recommended by my therapist/psychiatrist to help me:
 - **Customizable Durations**
   - Work sessions: 5–30 min (in 5-min increments)
   - Break sessions: 5–15 min (in 5-min increments)
+  - Custom time can also be inputted
   
 - **Visual Progress**
   - Circular progress indicator showing remaining time
@@ -26,7 +27,7 @@ The **Pomodoro Method** was recommended by my therapist/psychiatrist to help me:
   - Desktop notifications for “Time to rest” and “Back to work”
 
 - **Controls**
-  - Play/Pause, Stop/Reset, and Mute buttons
+  - Play/Pause, and Stop/Reset buttons
 
 ---
 
